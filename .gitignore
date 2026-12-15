@@ -5,3 +5,4 @@ csrc/*.so
 *.egg-info/
 dist/
 build/
+reviews/
