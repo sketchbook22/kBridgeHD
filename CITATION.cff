@@ -7,6 +7,7 @@ authors:
     given-names: "Brian"
 version: "0.1.0"
 date-released: "2026-12-14"
+doi: 10.5281/zenodo.25218121
 repository-code: "https://github.com/sketchbook22/kBridgeHD"
 license: MIT
 keywords:

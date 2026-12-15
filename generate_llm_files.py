@@ -52,6 +52,7 @@ def main() -> None:
         "# kBridgeHD — Full LLM Context Bundle",
         "# Repository: https://github.com/sketchbook22/kBridgeHD",
         f"# Raw Base URL: {RAW_BASE_URL}",
+        "# Zenodo DOI: https://doi.org/10.5281/zenodo.25218121",
         "",
     ]
     for rel_str in KEY_FILES:

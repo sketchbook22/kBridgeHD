@@ -1,5 +1,7 @@
 # `kBridgeHD`
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25218121.svg)](https://doi.org/10.5281/zenodo.25218121)
+
 **High-Dimensional Fixed-$k$ Bridge-Preserving Candidate Graphs for Euclidean TSP**
 
 *(Companion high-dimensional repository to [`lensGraft`](https://github.com/sketchbook22/lensGraft), which covers 2D and 3D Delaunay triangulation repair.)*
@@ -70,4 +72,4 @@ AI assistants (large language models) were used extensively throughout this proj
 
 ## Citation & License
 
-Licensed under the [MIT License](LICENSE). See [CITATION.cff](CITATION.cff) for citation metadata and [ATTRIBUTIONS.md](ATTRIBUTIONS.md) for dataset credits and prior art.
+Licensed under the [MIT License](LICENSE). Permanently archived on Zenodo: **[DOI: 10.5281/zenodo.25218121](https://doi.org/10.5281/zenodo.25218121)**. See [CITATION.cff](CITATION.cff) for citation metadata and [ATTRIBUTIONS.md](ATTRIBUTIONS.md) for dataset credits and prior art.
