@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kbridgehd"
+version = "0.1.0"
+description = "High-Dimensional Fixed-k Bridge-Preserving Candidate Graphs for Euclidean TSP"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+fast = ["scipy>=1.10"]
+dev = ["pytest>=7.0"]
+
+[tool.setuptools.packages.find]
+include = ["kbridgehd*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

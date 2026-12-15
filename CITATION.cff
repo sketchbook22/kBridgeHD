@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "kBridgeHD: High-Dimensional Fixed-k Bridge-Preserving Candidate Graphs for Euclidean TSP"
+message: "If you use this software or benchmark suite, please cite it as below."
+type: software
+authors:
+  - family-names: "Davis"
+    given-names: "Brian"
+version: "0.1.0"
+date-released: "2026-12-14"
+repository-code: "https://github.com/sketchbook22/kBridgeHD"
+license: MIT
+keywords:
+  - traveling-salesman-problem
+  - high-dimensional-geometry
+  - candidate-sets
+  - held-karp
+  - csls
+  - sparse-neighborhood-graph
